@@ -38,7 +38,7 @@ public class MainActivity extends Activity {
 
     // ===================== 常用配置 =====================
     private static final String TARGET_URL = "https://mp.cn12315.com/pda_login";                /** 应用启动时加载的商户登录入口 */
-    private static final String SH_NO = "ckbs";                                                /** 商户编号 sh_no：会话过期跳 /pda_login 要用 */
+    private static final String SH_NO = "dingzhitang";                                                /** 商户编号 sh_no：会话过期跳 /pda_login 要用 */
     private static final String CLIENT_TAG = "cn12315pda";                                    /** PDA 客户端标识：服务端据此判断会话过期跳 /pda_login（大小写敏感，勿改） */
     private static final String STATUS_BAR_COLOR = "#428bca";                                /** 顶部状态栏颜色 */
     private static final String OFFLINE_TIP = "当前设备未联网\n请检查Wifi或移动数据";          /** 断网时显示的文字（纯文字，不含任何网址） */
